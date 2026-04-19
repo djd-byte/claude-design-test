@@ -1,0 +1,98 @@
+/* =====================================================================
+   Nam Coffee — design tokens (derived from /colors_and_type.css)
+   Shipped as CSS variables so they survive theme flip.
+   ===================================================================== */
+
+:root {
+  /* Light theme (default) */
+  --nam-01-brand: #c67c4e;
+  --nam-02-cream: #edd6c8;
+  --nam-03-ink: #313131;
+  --nam-04-hairline: #e3e3e3;
+  --nam-05-paper: #f9f2ed;
+
+  --color-bg-app: #f9f9f9;
+  --color-bg-surface: #ffffff;
+  --color-bg-surface-2: #ededed;
+  --color-bg-search: #2a2a2a; /* dark search stays dark */
+  --color-ink-1: #242424;
+  --color-ink-2: #313131;
+  --color-ink-3: #545454;
+  --color-ink-muted: #a2a2a2;
+  --color-ink-soft: #808080;
+  --color-divider: #ededed;
+  --color-divider-2: #e3e3e3;
+  --color-border-input: #e3e3e3;
+
+  --color-header-grad: linear-gradient(180deg, #111 0%, #313131 100%);
+  --color-accent: #c67c4e;
+  --color-accent-pressed: #b26e42;
+  --color-accent-ink: #ffffff;
+  --color-star: #fbbe21;
+  --color-promo: #ed5151;
+  --color-success: #36c07e;
+  --color-danger: #ed5151;
+
+  /* Radius */
+  --r-xs: 6px;
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-xl: 24px;
+  --r-full: 999px;
+
+  /* Shadow */
+  --shadow-sm: 0 4px 4px rgba(184, 184, 184, 0.25);
+  --shadow-md: 0 8px 24px rgba(31, 32, 40, 0.16);
+  --shadow-chip: 0 8px 20px rgba(198, 124, 78, 0.24);
+  --shadow-sheet: 0 -4px 24px rgba(0, 0, 0, 0.04);
+
+  /* Spacing */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-8: 32px;
+  --s-10: 40px;
+
+  /* Type */
+  --font-ui: 'Sora', system-ui, -apple-system, sans-serif;
+  --t-caption: 12px;
+  --t-body: 14px;
+  --t-label: 14px;
+  --t-h3: 16px;
+  --t-price: 18px;
+  --t-h2: 20px;
+  --t-h1: 32px;
+
+  /* Safe area for iOS PWA */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+
+  /* Stage (mobile frame on desktop) */
+  --stage-max-w: 430px;
+}
+
+/* ---- Dark theme ---- */
+html[data-theme='dark'] {
+  --color-bg-app: #0f0f10;
+  --color-bg-surface: #1a1a1c;
+  --color-bg-surface-2: #222225;
+  --color-bg-search: #2a2a2a;
+  --color-ink-1: #f4f4f4;
+  --color-ink-2: #ebebeb;
+  --color-ink-3: #c9c9c9;
+  --color-ink-muted: #7a7a7a;
+  --color-ink-soft: #9a9a9a;
+  --color-divider: #2a2a2a;
+  --color-divider-2: #2a2a2a;
+  --color-border-input: #2a2a2a;
+  --color-header-grad: linear-gradient(180deg, #050505 0%, #1a1a1a 100%);
+
+  --shadow-sm: 0 4px 4px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --shadow-chip: 0 8px 20px rgba(198, 124, 78, 0.35);
+  --shadow-sheet: 0 -4px 24px rgba(0, 0, 0, 0.3);
+}
